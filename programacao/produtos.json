@@ -1,0 +1,37 @@
+[
+    {
+        "id": 2,
+        "nome": "Calça Jeans",
+        "categoria": "Calças",
+        "preco": 119.9,
+        "descricao": "Calça jeans moderna."
+    },
+    {
+        "id": 3,
+        "nome": "Moletom Premium",
+        "categoria": "Moletons",
+        "preco": 139.9,
+        "descricao": "Moletom confortável e estiloso."
+    },
+    {
+        "id": 4,
+        "nome": "Vestido Casual",
+        "categoria": "Vestidos",
+        "preco": 89.9,
+        "descricao": "Vestido ideal para o dia a dia."
+    },
+    {
+        "id": 5,
+        "nome": "Sapato",
+        "categoria": "Calçado",
+        "preco": 29.9,
+        "descricao": "Sapato Ideal para o dia a dia"
+    },
+    {
+        "id": 6,
+        "nome": "Moletom",
+        "categoria": "Moletons",
+        "preco": 149.9,
+        "descricao": "Moletom confortável"
+    }
+]

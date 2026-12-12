@@ -1,0 +1,8 @@
+[
+    {
+        "nome": "Gustavo",
+        "email": "gustavo@gmail.com",
+        "salt": "279aec76a433335b3507dd16779e1504",
+        "senha_hash": "fc4540ae2660fcb27c52a3aea1c9914b95fae801a4f2c559e718b1a6cc8f4b01"
+    }
+]
